@@ -33,15 +33,11 @@ class Asteroid(CircleShape):
         rang = random.uniform(20, 50)
 
         a1 = Asteroid(
-            self.position.x,
-            self.position.y,
-            self.radius - ASTEROID_MIN_RADIUS
+            self.position.x, self.position.y, self.radius - ASTEROID_MIN_RADIUS
         )
         a1.velocity = self.velocity.rotate(rang) * 1.2
 
         a2 = Asteroid(
-            self.position.x,
-            self.position.y,
-            self.radius - ASTEROID_MIN_RADIUS
+            self.position.x, self.position.y, self.radius - ASTEROID_MIN_RADIUS
         )
         a2.velocity = self.velocity.rotate(-1 * rang) * 1.2
